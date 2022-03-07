@@ -17,14 +17,17 @@ Good Screams, a clone of Goodreads, is a website that allows users to explore di
 ## 4. Personal Movie List
 * Logged in users are able to add a specific movie to their own movie list
 * Logged in users are able to delete a specific movie from their own movie list
+* Logged in users can create additional lists
+> * Logged in users can mark movies as "watched" and "will watch"
 
 ## 5. Reviews
 * All users can click on a movie and read the reviews
 * Logged in users can submit a review onto a specific movie
 * Logged in users can edit their own review on a specific movie
 
-## 6. Watch history
-* Logged in users can mark movies as "watched" and "will watch"
+## 6. Search feature 
+* All users can search for movies in the search bar
+* All users can search for genres in the search bar
 
 ## 7. Production README
 * Explanation of what the app is and does
