@@ -3,7 +3,7 @@
 ## Sign up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website through a form.
 >* On the /signup page: I should be able to enter my username, email, and password into the form so I can access the website.
-  *After submitting the form I should be redirected to the home page as an authorized user.
+>* After submitting the form I should be redirected to the home page as an authorized user.
 #Acceptance Criteria
 * Form has clear input boxes for the user to put their information in
 * Form does not submit if there are errors in the sign up process (invalid email, empty boxes, password & confirmed password do not match).
