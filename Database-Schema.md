@@ -44,6 +44,7 @@
 | movieId  | Int      | Not Null FK |
 
 ***Foreign Key "userId" Reference User "Id"***
+
 ***Foreign Key "movieId" Reference Movies "Id"***
 
 ## Join Tables
@@ -56,6 +57,7 @@
 | listId   | Int      | Not Null FK |
 
 ***Foreign Key "moviesId" Reference Movies "Id"***
+
 ***Foreign Key "listId" Reference Lists "Id"***
 
 ###FavGenre
@@ -67,4 +69,5 @@
 | subGenreId | Int      | Not Null FK |
 
 ***Foreign Key "userId" Reference Users "Id"***
+
 ***Foreign Key "subGenreId" Reference SubGenre "Id"***
