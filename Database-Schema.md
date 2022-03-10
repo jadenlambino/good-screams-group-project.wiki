@@ -38,3 +38,20 @@
 | content  | Text     | Not Null    |
 | userId   | Int      | Not Null FK |
 | movieId  | Int      | Not Null FK |
+
+## Join Tables
+
+### MoviesList
+| Column   | DataType | Details     |
+|----------|----------|-------------|
+| SerialId | Int      | Pk Not Null |
+| moviesId | Int      | Not Null FK |
+| listId   | Int      | Not Null FK |
+
+### 
+
+| Column     | DataType | Details     |
+|------------|----------|-------------|
+| SerialId   | Int      | Pk Not Null |
+| userId     | Int      | Not Null FK |
+| subGenreId | Int      | Not Null FK |
