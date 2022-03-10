@@ -27,3 +27,28 @@
 >* On any given page of the site, there should be a "log out" button that is easily accessible.
 
 # Good Screams Features
+
+## Movie Library
+* As an unauthorized and unregistered user, I would like to be able to browse through the movie selection on the website
+>* I should also be able to click on a movie and be redirected to the movie's page and see a description, reviews, and rating.
+>* As a registered and authorized user, buttons in which I can add the movie to my own list should be present in the movie page and easily accessible .
+
+## Personal Movie Lists
+* As an authorized and registered user, I would like to be able to add movies to a predetermined list.
+* I would also like to be able to create my own lists and add movies to those as well
+>* After creation of a new list, I would like access to an edit button that allows me to update the properties of the list.
+* I would like to be able to delete an entire list that I do not have the need for, and be able to remove movies from lists without deleting the entirety of the list
+>* The webpage should dynamically update after each delete method
+>* I would like to see a warning popup that confirms whether or not I would like to proceed in deleting the specified item.
+
+## Reviews
+* As an unauthorized and unregistered user, I would like to be able to view the reviews that other users have left for a specific movie.
+* As an authorized and registered user, I would like to be able to leave my own review on a movie by pressing a button that is clearly stated as review and be redirected to a review form with input fields that are clearly specified. After filling out the input fields with the proper information, I would like to be able to submit the review via a button.
+>* I would also like to be able to edit or delete my own review via a dropdown menu with the option of edit and delete.
+>>* To edit a review I would like to be redirected to the form page with prior information already filled out for ease of access in updating my review. There should also be a button that allows me to submit the updated review.
+>>* To delete a review I would like there to be a warning popup that confirms whether or not I would like to proceed in deleting the specified review.
+
+## Search Feature
+* As an unauthorized and unregistered OR an authorized and registered user, I would like to be able to access the search bar in the top navigation of the website and search for a specified movie and/or genre.
+* After submitting the search query, I would like to be redirected to a page that displays all movies within the specified criteria.
+* When clicking on the search bar, I would like to see past searches in a dropdown menu that allows me to click on them to instantly fill out the input field of the search bar.
