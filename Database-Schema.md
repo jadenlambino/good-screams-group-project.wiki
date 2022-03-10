@@ -48,7 +48,7 @@
 | moviesId | Int      | Not Null FK |
 | listId   | Int      | Not Null FK |
 
-### 
+###FavGenre
 
 | Column     | DataType | Details     |
 |------------|----------|-------------|
