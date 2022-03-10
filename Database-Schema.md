@@ -60,7 +60,7 @@
 
 ***Foreign Key "listId" Reference Lists "Id"***
 
-###FavGenre
+### FavGenre
 
 | Column     | DataType | Details     |
 |------------|----------|-------------|
