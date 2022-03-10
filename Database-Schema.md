@@ -30,3 +30,11 @@
 | SerialId | Int          | Pk Not Null |
 | name     | Varchar(255) | Not Null    |
 | userId   | Int          | Not Null FK |
+
+## Reviews
+| Column   | DataType | Details     |
+|----------|----------|-------------|
+| SerialId | Int      | Pk Not Null |
+| content  | Text     | Not Null    |
+| userId   | Int      | Not Null FK |
+| movieId  | Int      | Not Null FK |
