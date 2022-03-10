@@ -1,4 +1,4 @@
-[DataBase] <img width="705" alt="Screen Shot 2022-03-10 at 3 31 53 PM" src="https://user-images.githubusercontent.com/95773936/157772981-5d0735c4-2fa3-474f-86c0-615cb7259c30.png">
+<img width="705" alt="Screen Shot 2022-03-10 at 3 31 53 PM" src="https://user-images.githubusercontent.com/95773936/157772981-5d0735c4-2fa3-474f-86c0-615cb7259c30.png">
 
 
 ## Users
@@ -24,12 +24,16 @@
 | subGenreId | Int          | Not Null FK |
 | rating     | Numeric(4,2) |             |
 
+***Foreign Key "subGenreId" Reference subGenre "Id"***
+
 ## Lists
 | Column   | DataType     | Details     |
 |----------|--------------|-------------|
 | SerialId | Int          | Pk Not Null |
 | name     | Varchar(255) | Not Null    |
 | userId   | Int          | Not Null FK |
+
+***Foreign Key "userId" Reference Users "Id"***
 
 ## Reviews
 | Column   | DataType | Details     |
@@ -38,6 +42,9 @@
 | content  | Text     | Not Null    |
 | userId   | Int      | Not Null FK |
 | movieId  | Int      | Not Null FK |
+
+***Foreign Key "userId" Reference User "Id"***
+***Foreign Key "movieId" Reference Movies "Id"***
 
 ## Join Tables
 
@@ -48,6 +55,9 @@
 | moviesId | Int      | Not Null FK |
 | listId   | Int      | Not Null FK |
 
+***Foreign Key "moviesId" Reference Movies "Id"***
+***Foreign Key "listId" Reference Lists "Id"***
+
 ###FavGenre
 
 | Column     | DataType | Details     |
@@ -55,3 +65,6 @@
 | SerialId   | Int      | Pk Not Null |
 | userId     | Int      | Not Null FK |
 | subGenreId | Int      | Not Null FK |
+
+***Foreign Key "userId" Reference Users "Id"***
+***Foreign Key "subGenreId" Reference SubGenre "Id"***
