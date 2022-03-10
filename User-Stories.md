@@ -1,4 +1,4 @@
-### Users
+# Users
 
 ## Sign up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website through a form.
@@ -26,4 +26,4 @@
 * As a user that is logged in, I would like to be able to log out via an easy to find button on the top navigation bar.
 >* On any given page of the site, there should be a "log out" button that is easily accessible.
 
-### Good Screams Features
+# Good Screams Features
