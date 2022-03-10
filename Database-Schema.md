@@ -1,4 +1,1 @@
-| column   | DataType | Details     |
-|----------|----------|-------------|
-| SerialId | Int      | Pk Not Null |
-|          |          |             |
+![](https://dbdiagram.io/d/622692c161d06e6eadbc5bc3)
