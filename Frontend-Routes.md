@@ -34,6 +34,13 @@ This page displays all movies contained in the database.
 This page displays the information about a specific movie. There should be an add button in order to add the movie to a list. The reviews of the movie should also be shown here. 
 * GET /movies/:id
 * POST /movies/:id
+* PATCH /movies/:id
+* DELETE /movies/:id
+
+## /reviews/new
+This page contains a form in which users can create a new review. There should be an add button which allows users to submit the review after filling in the required field. There should also be a button which allows the user to exit out of the form and be redirected back to the movie page.
+* GET /reviews/new
+* POST /reviews/new
 
 ## /searchresults
 This page displays the movies that fit the criteria of the search query.
