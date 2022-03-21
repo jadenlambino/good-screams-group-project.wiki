@@ -54,6 +54,18 @@
 
 ***Foreign Key "movieId" Reference Movies "Id"***
 
+## Types
+| Column   | DataType     | Details     |
+|----------|--------------|-------------|
+| SerialId | Int          | Pk Not Null |
+| name     | Varchar(100) | Not Null    |
+
+## Site
+| Column   | DataType     | Details     |
+|----------|--------------|-------------|
+| SerialId | Int          | Pk Not Null |
+| name     | Varchar(100) | Not Null    |
+
 ## Join Tables
 
 ### MoviesList
