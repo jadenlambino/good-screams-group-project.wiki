@@ -13,7 +13,7 @@ This page displays a signup form
 * POST /signup
 
 ## /
-This page displays the different types of genres with a certain amount of movies within each category. It also would displays a navigation bar containing the search bar, login button OR logout button. 
+This page displays when the user first accesses the website. It displays the navigation bar, footer, and a small description of the website with a button that prompts the user to enter the website through our user authentication system.
 * GET /
 
 ## /home 
