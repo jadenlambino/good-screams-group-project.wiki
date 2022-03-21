@@ -20,12 +20,16 @@
 | name     | Varchar(50) | Not Null    |
 
 ## Movies
-| Column     | DataType     | Details     |
-|------------|--------------|-------------|
-| SerialId   | Int          | Pk Not Null |
-| name       | Varchar(255) | Not Null    |
-| subGenreId | Int          | Not Null FK |
-| rating     | Numeric(4,2) |             |
+| Column      | DataType     | Details     |
+|-------------|--------------|-------------|
+| SerialId    | Int          | Pk Not Null |
+| name        | Varchar(255) | Not Null    |
+| rating      | Numeric(4,2) | Not Null    |
+| releaseDate | Datetime     | Not Null    |
+| description | Text         | Not Null    |
+| budget      | Int          | Not Null    |
+| revenue     | Int          | Not Null    |
+| subGenreId  | Int          | Not Null    |
 
 ***Foreign Key "subGenreId" Reference subGenre "Id"***
 
