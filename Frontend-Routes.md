@@ -16,6 +16,11 @@ This page displays a signup form
 This page displays the different types of genres with a certain amount of movies within each category. It also would displays a navigation bar containing the search bar, login button OR logout button. 
 * GET /
 
+## /home 
+This is the page that displays after a user is registered and authenticated. This page allows for users to see recommendations based on their favorite genres displayed on the side.
+
+# Other Routes
+
 ## /mylists
 This page displays the various lists that are owned by the logged in user. There is also a button displayed that allows users to create a new list. It displays the default list "Want To Watch" and users can change the list and it will update dynamically.
 * GET /mylists
