@@ -66,6 +66,22 @@
 | SerialId | Int          | Pk Not Null |
 | name     | Varchar(100) | Not Null    |
 
+## Media
+| Column   | DataType     | Details     |
+|----------|--------------|-------------|
+| SerialId | Int          | Pk Not Null |
+| name     | Varchar(150) | Not Null    |
+| key      | Varchar(150) | Not Null    |
+| siteId   | Int          | Not Null FK |
+| typeId   | Int          | Not Null FK |
+| movieId  | Int          | Not Null Fk |
+
+***Foreign Key "siteId" Reference Sites "Id"***
+
+***Foreign Key "typeId" Reference Types "Id"***
+
+***Foreign Key "movieId" Reference Movies "Id"***
+
 ## Join Tables
 
 ### MoviesList
