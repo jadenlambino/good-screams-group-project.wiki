@@ -43,12 +43,11 @@
 
 ## Reviews
 * As an unauthorized and unregistered user, I would like to be able to view the reviews that other users have left for a specific movie.
-* As an authorized and registered user, I would like to be able to leave my own review on a movie by pressing a button that is clearly stated as review and be redirected to a review form with input fields that are clearly specified. After filling out the input fields with the proper information, I would like to be able to submit the review via a button.
->* I would also like to be able to edit or delete my own review via a dropdown menu with the option of edit and delete. Both the editing and deleting methods should update dynamically.
->>* To edit a review I would like to be redirected to the form page with prior information already filled out for ease of access in updating my review. There should also be a button that allows me to submit the updated review.
+* As an authorized and registered user, I would like to be able to leave my own review on a movie by pressing a button that is clearly stated as review and be able to see a form that pops up containing the fields that contain the review. After filling out the input fields with the proper information, I would like to be able to submit the review via a button.
+>* I would also like to be able to edit or delete my own review via a button with the option of edit and delete. Both the editing and deleting methods should update dynamically.
+>>* To edit a review I would like to see a form that contains already filled out for ease of access in updating my review. There should also be a button that allows me to submit the updated review.
 >>* To delete a review I would like there to be a warning popup that confirms whether or not I would like to proceed in deleting the specified review.
 
 ## Search Feature
-* As an unauthorized and unregistered OR an authorized and registered user, I would like to be able to access the search bar in the top navigation of the website and search for a specified movie and/or genre.
+* As an authorized and registered user, I would like to be able to access the search bar in the top navigation of the website and search for a specified movie and/or genre.
 * After submitting the search query, I would like to be redirected to a page that displays all movies within the specified criteria.
-* When clicking on the search bar, I would like to see past searches in a dropdown menu that allows me to click on them to instantly fill out the input field of the search bar.
